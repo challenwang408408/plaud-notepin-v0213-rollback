@@ -1,0 +1,9 @@
+# Never commit proprietary firmware binaries or runtime artifacts
+firmware/*.bin
+logs/
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.local
